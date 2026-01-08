@@ -1,0 +1,17 @@
+{
+  // Ensure PowerShell profiles are enabled and loaded
+  "terminal.integrated.profiles.windows": {
+    "PowerShell": {
+      "source": "PowerShell",
+      "args": ["-NoExit", "-Command", ". $PROFILE; $env:Path = [System.Environment]::GetEnvironmentVariable('Path','Machine') + ';' + [System.Environment]::GetEnvironmentVariable('Path','User')"]
+    },
+    "PowerShell (x64)": {
+      "source": "PowerShell",
+      "args": ["-NoExit", "-Command", ". $PROFILE; $env:Path = [System.Environment]::GetEnvironmentVariable('Path','Machine') + ';' + [System.Environment]::GetEnvironmentVariable('Path','User')"]
+    }
+  },
+  // Default terminal profile
+  "terminal.integrated.defaultProfile.windows": "PowerShell",
+  // Enable automatic profile loading
+  "powershell.enableProfileLoading": true
+}

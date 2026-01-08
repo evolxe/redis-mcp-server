@@ -1,0 +1,29 @@
+{
+  "name": "schema2redis-mcp",
+  "version": "1.0.0",
+  "description": "MCP server that stores any JSON payload in Redis with optional JSON Schema validation",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "client": "node client.js",
+    "stop": "node stop-server.js"
+  },
+  "keywords": [
+    "mcp",
+    "redis",
+    "json-schema",
+    "model-context-protocol"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "ajv": "^8.17.1",
+    "json-stable-stringify": "^1.0.1",
+    "redis": "^4.7.0",
+    "zod": "^3.23.8"
+  }
+}
+
+
